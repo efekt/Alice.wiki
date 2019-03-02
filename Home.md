@@ -1,1 +1,1 @@
-[Commands](https://github.com/efekt/Alice/wiki/Commands)
+[Commands](https://github.com/efekt/Alice/wiki/Commands) - all bot's commands
