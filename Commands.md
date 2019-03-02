@@ -1,4 +1,3 @@
-# Commands:
 ### Default prefix: `<`
 - `<prefix` `new-prefix` - changes the prefix (max 1 character)
 
