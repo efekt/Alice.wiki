@@ -1,1 +1,1 @@
-Welcome to the Alice wiki!
+[Commands](https://github.com/efekt/Alice/wiki/Commands)
