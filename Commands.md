@@ -24,8 +24,6 @@
 		- `command`
 	- **`enable`** - enables command
 		- `command`
-- **`<top`** `loadall` - loads all messages ever sent on the server
-	(can take some time, depends on the server's size)
 
 **Utils commands:**
 - **`<ping`** - checks bot's ping to discord servers
