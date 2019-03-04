@@ -36,7 +36,7 @@
 - **`<h`** (nsfw)
 	- `neko` - picture of neko
 	- `random` - random picture
-- **`<neko`** (sfw version of **`<h`** `neko`)
+- **`<neko`** (nsfw)
 - **`<mc`** - minecraft server stats
 	- `server` - server ip/address
 - **`<apex`** - Apex statistics
