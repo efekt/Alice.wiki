@@ -34,8 +34,8 @@
 
 - **`<asuna`** - shows random art of Asuna
 - **`<h`** (nsfw)
-	- **`category`** - category of your choice
-	- `list` - lists all categories
+	- `category` - category of your choice
+	- **`list`** - lists all categories
 - **`<neko`** (nsfw)
 - **`<mc`** - minecraft server stats
 	- `server` - server ip/address
