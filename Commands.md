@@ -34,8 +34,8 @@
 
 - **`<asuna`** - shows random art of Asuna
 - **`<h`** (nsfw)
-	- `neko` - picture of neko
-	- `random` - random picture
+	- **`category`** - category of your choice
+	- `list` - lists all categories
 - **`<neko`** (nsfw)
 - **`<mc`** - minecraft server stats
 	- `server` - server ip/address
@@ -49,3 +49,4 @@
 - **`<tomek`** - Tomek
 - **`<tomasz`** - Tomasz
 - **`<kojima`** - Kojumbo
+- **`<wiki`** - searches for article on wikipedia
