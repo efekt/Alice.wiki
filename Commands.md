@@ -25,6 +25,7 @@
 		- `command`
 	- **`enable`** - enables command
 		- `command`
+- **`<img-only`** - sets  text channel to img-only (any messages without images will be automatically deleted)
 
 **Voice commands:**
 
