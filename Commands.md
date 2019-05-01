@@ -30,9 +30,9 @@
 **Voice commands:**
 
 - **`play`** - plays audio 
+	- `keywords` - searches YouTube
 	- `url` - url of the content you want to play
 		(supports: YouTube, SoundCloud, Bandcamp, Vimeo, Twitch streams, http urls) 
-	- `keywords` - searches YouTube
 - **`pause`** - pauses audio
 - **`join`** - joins channel you are currently connected to
 - **`leave`** - leaves channel
