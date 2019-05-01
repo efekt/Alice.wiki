@@ -32,8 +32,7 @@
 - **`play`** - plays audio 
 	- `url` - url of the content you want to play
 		(supports: YouTube, SoundCloud, Bandcamp, Vimeo, Twitch streams, http urls) 
-	- **`ytsearch:`** `keywords` - searches YouTube
-	- **`scsearch:`** `ketwords` - searches SoundCloud
+	- `keywords` - searches YouTube
 - **`pause`** - pauses audio
 - **`join`** - joins channel you are currently connected to
 - **`leave`** - leaves channel
