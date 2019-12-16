@@ -64,6 +64,7 @@
 **Games commands:**
 - **`<topgames`** - shows ranking of the most popular games on the server
 	- `page` - page number
+	- `@user` - user's topgames
 	- **`all`** - shows ranking of all games from all servers Alice is connected to
 - **`<mc`** - minecraft server stats
 	- `server` - server ip/address
